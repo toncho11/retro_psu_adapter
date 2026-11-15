@@ -1,0 +1,21 @@
+# Bill of materials (BOM)
+
+| Name | Value | Comment |
+|---|---|---|
+| U1 | Arduino Nano v3.x | ATmega328P controller |
+| Q1 | 2N3904 | NPN transistor, DCOK control |
+| Q2 | 2N7000 | N-channel MOSFET, green LED control |
+| R3, R15 | 1 kΩ | Resistors (2 pcs) |
+| R4 | 22 kΩ | Resistor |
+| R5 | 47 kΩ, 1% | +5 V TAP voltage divider |
+| R6 | 10 kΩ, 1% | +5 V TAP voltage divider |
+| R8 | 100 kΩ | Resistor |
+| R11 | 10 kΩ | DCOK pull-up resistor |
+| R13 | 100 Ω | Resistor |
+| R14 | 2.2 kΩ | Resistor |
+| C1 | 100 nF ceramic (optional) | Ceramic capacitor |
+| D1 | Green LED | 3 mm, through-hole |
+| D2 | Red LED | 3 mm, through-hole |
+| J1 | ATX_PSU (optional) | 3-pin, 2.54 mm header |
+| J2 | MOTHERBOARD (optional) | 3-pin, 2.54 mm header |
+| 14-pin connector | [Molex 39-01-3143](https://fr.aliexpress.com/item/1005007722534291.html) | Male Mini-Fit Jr. connector, 4.2 mm pitch, 14 positions |
