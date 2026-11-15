@@ -44,7 +44,8 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Compile and install firmware on the Arduino Nano
 * Connect the male 14 pin connector to both DS1188 and the ATX adapter. Use pins provided in the doc ... TODO for the DS118 and the PCB labels. 
 * Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits.
-<img src="images/20261108_111047.jpg" alt="Model AA" width="200"> 
+<img src="images/20261108_111047.jpg" alt="Model AA" width="200">
+
 * Calibrate the TAP 5V - ... TODO3
 * Test before connecting to a motherboard
 
