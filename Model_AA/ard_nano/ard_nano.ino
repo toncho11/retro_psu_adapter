@@ -4,7 +4,7 @@
  * WARNING: This firmware uses ATmega328P-specific low-level registers
  * and interrupts (PINB, PORTB, PCINT0_vect). It may not work on
  * other Arduino variants without modification. Verify compatibility
- * and DCOK behavior before use.
+ * and DCOK behavior before use. Tested with Arduino Nano clone.
  *
  * D11 = ATX PWR_OK
  * A0  = VAX +5V sense (47k / 10k divider)
@@ -17,7 +17,7 @@
  * Green LED follows actual DCOK through Q2.
  *
  * Logic:
- * - Startup requires PWR_OK HIGH + 4.85..5.20 V for 1 second.
+*  - Startup requires PWR_OK HIGH and a valid +5V TAP continuously for 1 second (4.85..5.20 V initially, then 4.80..5.25 V).
  * - Once running, valid TAP voltage is 4.80..5.25 V.
  * - PWR_OK falling edge drops DCOK immediately by interrupt.
  * - <4.80 V or >5.25 V also drops DCOK and starts recovery.
