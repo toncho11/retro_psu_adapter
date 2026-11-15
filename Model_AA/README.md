@@ -48,7 +48,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 <img src="images/20261108_111047.jpg" alt="Model AA" width="200">
 
 * Calibrating the +5V TAP - Measure the +5V TAP voltage near the motherboard connector with a multimeter. Open the Arduino Serial Monitor at **9600 baud** and note the reported `ADC` value. Calculate the new calibration factor using **SCALE = measured voltage / ADC value**. For example, if the multimeter reads 5.02 V and ADC = 835, then SCALE = 5.02 / 835 = 0.006012. Replace `0.006001` with the new value in `const float SCALE = 0.006001;`, upload the firmware again, and verify the reading.
-* Test the ATX Model AA adapter before connecting to a motherboard
+* Test the ATX Model AA adapter before connecting it to a motherboard. Disconnect ATX power good for example and verify that this removes DCOK - the green led goes off or measure LOW on the DCOK output.
 
 # Warnings and important notes (including hardware and personal **safety** and software)
 
