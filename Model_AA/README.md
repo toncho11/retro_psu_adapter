@@ -5,9 +5,32 @@ Model AA is primary designed for the DEC Vax station 3100 M38, but can be used f
 <img src="images/20261108_111525.jpg" alt="Model AA" width="500"> 
 The Protective Earth (PE) between the case and the PSU is not available on this photo. More images are available at: <a href="https://github.com/toncho11/retro_psu_adapter/tree/main/Model_AA/images">Images</a>
 
-# Current functionality
+# Adapter Description
 
-The adapter monitor the power good (PG) of the ATX PSU. It also monitors the 5V rail neat the the motherboard connector. This is called 5V TAP. Once both of them have been stable for specific amount of time (1 second for example) the adapter sends a valid DC OK to the VAX. Pull down resistors are incorporated to avoid dangling signals and prevent accendental startup or shutdown. The card has two diagnostic leds - greend and red. TODO1
+The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near the VAX motherboard connector (**5V TAP**). Once both signals remain stable for a specified period (e.g., 1 second), the adapter asserts DCOK, allowing the VAX to leave reset and start booting. Pull-down resistors prevent floating signals and unintended operation.
+
+**5 inputs:**
+- ATX +5VSB (Arduino power)
+- ATX GND
+- ATX PG (PWR_OK)
+- VAX motherboard GND
+- VAX motherboard +5V TAP
+
+**1 output:**
+- **DCOK:** Signals the VAX to leave reset and begin booting.
+
+**Protection:**
+- During operation, the valid 5V TAP range is **4.80–5.25 V**.
+- A falling PWR_OK signal immediately forces DCOK LOW via interrupt.
+- A 5V TAP outside the valid range also forces DCOK LOW.
+- After a fault, the controller waits 1 second before repeating startup qualification.
+
+**Status LEDs:**
+- **Green:** Indicates the DCOK status. Not controlled by the Arduino, but by a DCOK high signal.
+- **Red:** Indicates a power fault or interruption. It remains ON for up to 5 seconds, even if the fault was brief, giving you time to notice the problem.
+- A new red warning occurs only after successful recovery followed by another fault.
+
+The current adapter cannot distinguish an intentional PSU shutdown from a power fault; both may trigger the red LED.
 
 # How to build
 
