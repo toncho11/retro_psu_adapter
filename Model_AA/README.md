@@ -10,11 +10,11 @@ The Protective Earth (PE) between the case and the PSU is not available on this 
 The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near the VAX motherboard connector (**5V TAP**). Once both signals remain stable for a specified period (e.g., 1 second), the adapter asserts DCOK, allowing the VAX to leave reset and start booting. Pull-down resistors prevent floating signals and unintended operation.
 
 **5 inputs:**
-- ATX +5VSB (Arduino power)
+- ATX +5VSB (powers the Arduino)
 - ATX GND
 - ATX PG (PWR_OK)
 - VAX motherboard GND
-- VAX motherboard +5V TAP
+- VAX motherboard +5V TAP (the other end must be near the VAX motherboard)
 
 **1 output:**
 - **DCOK:** Signals the VAX to leave reset and begin booting.
@@ -22,7 +22,7 @@ The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near
 **Protection:**
 - During operation, the valid 5V TAP range is **4.80–5.25 V**.
 - A falling PWR_OK signal immediately forces DCOK LOW via interrupt.
-- A 5V TAP outside the valid range also forces DCOK LOW.
+- A 5V TAP outside the valid voltage range also forces DCOK LOW.
 - After a fault, the controller waits 1 second before repeating startup qualification.
 
 **Status LEDs:**
@@ -43,7 +43,8 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes-including-hardware-and-personal-safety-and-software) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
 * Connect the male 14 pin connector to both DS1188 and the ATX adapter. Use pins provided in the doc ... TODO for the DS118 and the PCB labels. 
-* Tap into the 5V near the motherboard's connector and the GND - these are inputs for the PCB
+* Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits.
+<img src="images/20261108_111047.jpg" alt="Model AA" width="200"> 
 * Calibrate the TAP 5V - ... TODO3
 * Test before connecting to a motherboard
 
