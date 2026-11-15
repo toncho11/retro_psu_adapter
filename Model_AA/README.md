@@ -8,7 +8,7 @@ More images are available at: <a href="https://github.com/toncho11/retro_psu_ada
 
 # Adapter Description
 
-The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near the VAX motherboard connector (**5V TAP**). Once both signals remain stable for a specified period (e.g., 1 second), the adapter asserts DCOK, allowing the VAX to leave reset and start booting. Pull-down resistors prevent floating signals and unintended operation.
+The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near the VAX motherboard connector (**5V TAP**). Once both signals remain stable for a specified period (e.g., 1 second), the adapter asserts DCOK, allowing the VAX to leave reset and start booting. Pull-down resistors prevent floating signals and unintended operation. Diagnostic messages are printed to the Arduino Serial Monitor every 250 ms when SERIAL_DEBUG is enabled (9600 baud).
 
 **5 inputs:**
 - ATX +5VSB (powers the Arduino)
