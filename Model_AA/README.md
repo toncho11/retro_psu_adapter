@@ -4,7 +4,7 @@ Model AA is primary designed for the DEC Vax station 3100 M38, but can be used f
 
 <img src="images/20261108_111525.jpg" alt="Model AA" width="500"> 
 
-**WARNING: This photo is for illustrative purposes only. Do not assume that the arrangements shown represent safe or recommended installation practices!** For example, the Protective Earth (PE) connection between the computer case and the PSU is not shown in this photo!
+**WARNING: This photo is for illustrative purposes only. Do not assume that the arrangements shown (this or any photo) represent safe or recommended installation practices!** For example, the Protective Earth (PE) connection between the computer case and the PSU is not shown in this photo!
 More images are available at: <a href="https://github.com/toncho11/retro_psu_adapter/tree/main/Model_AA/images">Images</a>
 
 # Adapter Description
@@ -46,7 +46,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
 * Connect the male 14 pin connector to both DS1188 and the ATX adapter. Use pins provided in the doc ... TODO for the DS118 and the PCB labels. 
-* Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits.
+* Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits. 
 <img src="images/20261108_111047.jpg" alt="Model AA" width="200">
 
 * Calibrating the +5V TAP - Measure the +5V TAP voltage near the motherboard connector with a multimeter. Open the Arduino Serial Monitor at **9600 baud** and note the reported `ADC` value. Calculate the new calibration factor using **SCALE = measured voltage / ADC value**. For example, if the multimeter reads 5.02 V and ADC = 835, then SCALE = 5.02 / 835 = 0.006012. Replace `0.006001` with the new value in `const float SCALE = 0.006001;`, upload the firmware again, and verify the reading.
