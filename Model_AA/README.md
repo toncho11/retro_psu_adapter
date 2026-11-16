@@ -36,20 +36,21 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 
 # How to build
 
+* check [Disclaimer](https://github.com/toncho11/retro_psu_adapter/blob/main/DISCLAIMER.txt) first
 * check the [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md) to understand what voltages and max current you need
-* find a compatible ATX power supply. A list is available [here](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/compatible_psu.md). Only the Antec model is tested. 
-* Print PCB. You can use PCBWAY.
+* find a compatible ATX power supply. A list is available [here](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/compatible_psu.md). Only the Antec model has been tested, and full compatibility cannot be guaranteed.
+* Print PCB.
 * Order [BOM](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/kicad/BOM.md)
 * Order [DS1188 ATX splitter](https://www.amazon.com/clp/B01NBU2C64). Other splitters might be cheaper, but this one is the only one that seems to have really tick tracks that can sustain hight current. Ordering to Europe is expensive.
 * Solder the electronic components
-* Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes-including-hardware-and-personal-safety-and-software) for personal and hardware safety and other important notes!!!
+* Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
 * Connect the male 14 pin connector to both DS1188 and the ATX adapter. Use pins provided in the doc ... TODO for the DS118 and the PCB labels. 
 * Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits.
 <img src="images/20261108_111047.jpg" alt="Model AA" width="200">
 
 * Calibrating the +5V TAP - Measure the +5V TAP voltage near the motherboard connector with a multimeter. Open the Arduino Serial Monitor at **9600 baud** and note the reported `ADC` value. Calculate the new calibration factor using **SCALE = measured voltage / ADC value**. For example, if the multimeter reads 5.02 V and ADC = 835, then SCALE = 5.02 / 835 = 0.006012. Replace `0.006001` with the new value in `const float SCALE = 0.006001;`, upload the firmware again, and verify the reading.
-* Test the ATX Model AA adapter before connecting it to a motherboard. Disconnect ATX power good for example and verify that this removes DCOK - the green led goes off or measure LOW on the DCOK output.
+* Have the ATX adapter inspected and validated by a qualified electrical engineer. Test the Model_AA adapter before connecting it to the motherboard. For example, disconnect the ATX Power Good (PWR_OK) signal and verify that DCOK goes LOW: the green LED should turn off, and the DCOK output should measure approximately 0 V.
 
 # Warnings and important notes 
 
