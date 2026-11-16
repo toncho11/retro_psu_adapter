@@ -51,7 +51,9 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Calibrating the +5V TAP - Measure the +5V TAP voltage near the motherboard connector with a multimeter. Open the Arduino Serial Monitor at **9600 baud** and note the reported `ADC` value. Calculate the new calibration factor using **SCALE = measured voltage / ADC value**. For example, if the multimeter reads 5.02 V and ADC = 835, then SCALE = 5.02 / 835 = 0.006012. Replace `0.006001` with the new value in `const float SCALE = 0.006001;`, upload the firmware again, and verify the reading.
 * Test the ATX Model AA adapter before connecting it to a motherboard. Disconnect ATX power good for example and verify that this removes DCOK - the green led goes off or measure LOW on the DCOK output.
 
-# Warnings and important notes (including hardware and personal **safety** and software)
+# Warnings and important notes 
+
+These are important warnings regarding hardware safety, personal safety, and software.
 
 * WARNING: External ATX PSU may leave chassis (you computer's case) unearthed! You are probably using an external ATX PSU that it is not touching the computer's case. An internal PSU is grounded and it touches the case. This grounds the case as well. An external PSU changes that. The case might still be grounded through the motherboard's several ground lines, but a proper Protective Earth (PE) line is still needed between the case and the ATX PSU!
 * WARNING: A short circuit on the 5V TAP line and a ground can be very dangerous. The holes on the adapter for these lines are very close. You might either solder them together by error or simply touch them using loose wires. Your ATX protection will probably not trigger because it will be within the limits of the PSU power supply's overcurrent protection. The PSU will think you are simply consuming a lot of power. But cables will start melting, exposing these cables to touch other surfaces and creating even bigger problem after a few seconds.
