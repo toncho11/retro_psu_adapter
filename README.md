@@ -1,5 +1,5 @@
 # What is it?
-A retro ATX power adapter for retro computers that focuses on the POWER GOOD (PG) signal (also called DCOK), light voltage protection and diagnostic for old computers such as DEC VAX 3100 M38 and SGI Indy. This project can be used if your original power supply unit (PSU) has failed or you prefer not to use it. The design is experimental and not safety-certified. [Read the Disclaimer](https://github.com/toncho11/retro_psu_adapter#disclaimer) below. This is a hobbist, open source, non commercial project.
+A retro ATX power adapter for retro computers that focuses on the POWER GOOD (PG) signal (also called DCOK), light voltage protection and diagnostic for old computers such as DEC VAX 3100 M38 and SGI Indy. This project can be used if your original power supply unit (PSU) has failed or you prefer not to use it. The design is experimental and not safety-certified. [Read the Disclaimer](https://github.com/toncho11/retro_psu_adapter#disclaimer) below. This is a hobbist, open source, non commercial project. It is a community project that aims at preserving old computers.
 
 <img src="https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/images/early_prototype_model_aa.png" alt="PSU Adapter" width="500">
 An early Model AA prototype.
