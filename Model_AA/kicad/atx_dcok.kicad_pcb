@@ -4030,5 +4030,53 @@
 		(net "/RED_K")
 		(uuid "e56c151b-9f02-4bad-8771-fbb5e45c363b")
 	)
+	(gr_text "LICENSE HARDWARE - CERN-OHL-P-2.0"
+		(at 79 88.9 0)
+		(layer "B.SilkS")
+		(uuid "cb32c75c-65a4-4ac2-9153-61122cf41f3b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "LICENSE SOFTWARE - MIT"
+		(at 79 90.35 0)
+		(layer "B.SilkS")
+		(uuid "d18313f9-85bc-4580-a561-250145f6594e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "EXPERIMENTAL - USE AT YOUR OWN RISK"
+		(at 79 91.8 0)
+		(layer "B.SilkS")
+		(uuid "d1769f98-dd3f-4420-b2d1-239aedeafa96")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "NO WARRANTY - VERIFY WIRING BEFORE USE"
+		(at 79 93.25 0)
+		(layer "B.SilkS")
+		(uuid "605bb8a1-dff5-4489-ae8e-c1464b530a4b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify left mirror)
+		)
+	)
 	(embedded_fonts no)
 )
