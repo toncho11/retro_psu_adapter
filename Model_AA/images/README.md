@@ -2,7 +2,7 @@
 
 This folder contains real photographs of experimental builds of the **retro_psu_adapter** project, including PCB assembly, wiring, and connections to the DEC VAXstation 3100 power system.
 
-The designs may contain errors. Some safety precautions may be absent or not visible in these experimental photographs. **Do not assume that the arrangements shown represent safe or recommended installation practices.**
+The designs may contain errors. Some safety precautions may be absent or not visible in these experimental photographs. **Do not assume that the arrangements shown represent safe or recommended installation practices!!!**
 
 **⚠️ Important Safety Notice**
 
