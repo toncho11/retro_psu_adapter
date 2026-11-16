@@ -4,7 +4,7 @@ Model AA is primary designed for the DEC Vax station 3100 M38, but can be used f
 
 <img src="images/20261108_111525.jpg" alt="Model AA" width="500"> 
 
-**WARNING: Do not assume that the arrangements shown represent safe or recommended installation practices!** For example, the Protective Earth (PE) connection between the case and the PSU is missing from this photo.
+**WARNING: This photo is for illustrative purposes only. Do not assume that the arrangements shown represent safe or recommended installation practices!** For example, the Protective Earth (PE) connection between the computer case and the PSU is not shown in this photo.
 More images are available at: <a href="https://github.com/toncho11/retro_psu_adapter/tree/main/Model_AA/images">Images</a>
 
 # Adapter Description
