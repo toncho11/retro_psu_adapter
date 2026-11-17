@@ -45,8 +45,12 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Solder the electronic components
 * Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
-* Connect the male 14 pin connector to both DS1188 and the ATX adapter. Use pins provided in the doc ... TODO for the DS118 and the PCB labels. 
-* Tap into the +5 V line near the motherboard connector. This can be done by carefully stripping approximately 1 cm of insulation from the +5 V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits. Tapping into the 5 V and GND lines can be tricky. If needed, ask a qualified specialist for assistance.
+* wire the male 14 pin connector (provided with cables) to the DS1188. Check pins [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md).
+* Wiring the adapter:
+  * Connect the GND, +5VSB, Power good (side ATX) to the ATX power supply through the DS188.
+  * Connect the DCOK of ATX adapter (side motherboard) to the VAX DCOK. Check pins [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md).
+  * Tap into the +5V line near the motherboard connector using a tick enough wire. This can be done by carefully stripping approximately 1 cm of insulation from the +5V wire running from the DS1188 to the motherboard and soldering a thin sensing wire to it. Connect the other end of the TAP wire to the Model AA adapter (motherboard side) labeled 5V TAP. This allows Model_AA to measure the voltage close to the motherboard. Finally, ensure the soldered connection is properly insulated to prevent short circuits. 
+  * Perform the same procedure as for the TAP 5V, but for the GND line. The TAP GND line goes into GND motherboard side. Tapping into the 5V and GND lines can be tricky. If needed, ask a qualified specialist for assistance.
 <img src="images/20261108_111047.jpg" alt="Model AA" width="200">
 
 * Calibrating the +5V TAP - Measure the +5V TAP voltage near the motherboard connector with a multimeter. Open the Arduino Serial Monitor at **9600 baud** and note the reported `ADC` value. Calculate the new calibration factor using **SCALE = measured voltage / ADC value**. For example, if the multimeter reads 5.02 V and ADC = 835, then SCALE = 5.02 / 835 = 0.006012. Replace `0.006001` with the new value in `const float SCALE = 0.006001;`, upload the firmware again, and verify the reading.
