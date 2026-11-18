@@ -45,7 +45,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * Solder the electronic components
 * Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
-* wire the male 14 pin connector (provided with cables) to the DS1188. Check pins [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md).
+* wire the male 14 pin connector (provided with cables) to the DS1188. Check pins [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md). **⚠️ WARNING:** Use genuine copper wires of **18 AWG or thicker (lower AWG number)** for the high-current PSU connections, provided they meet the required current ratings. Undersized wires may overheat, melt their insulation, cause short circuits, and result in fire or serious equipment damage. Ensure connectors and terminals are also rated for the expected current.
 * Wiring the adapter:
   * Connect the GND, +5VSB, Power good (side ATX) of the ATX adapter to the ATX power supply through the DS188.
   * Connect the DCOK of ATX adapter (side motherboard) to the VAX DCOK through the 14 male connector. Check exact pin [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md).
