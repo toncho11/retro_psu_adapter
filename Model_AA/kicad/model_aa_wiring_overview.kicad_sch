@@ -203,8 +203,8 @@
 		(uuid "41d8d2c4-17fa-45ac-a862-bbf9013e6ffd")
 	)
 	(rectangle
-		(start 104.14 39.37)
-		(end 162.56 88.9)
+		(start 102.87 40.64)
+		(end 161.29 90.17)
 		(stroke
 			(width 0.4)
 			(type default)
@@ -523,9 +523,9 @@
 		)
 		(uuid "5ffabf85-11c9-4a46-84d6-98255e58d52e")
 	)
-	(text "PG"
+	(text "PG / PWR_OK"
 		(exclude_from_sim no)
-		(at 165.1 60.96 0)
+		(at 143.256 65.278 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -584,7 +584,7 @@
 	)
 	(text "GND"
 		(exclude_from_sim no)
-		(at 191.77 85.09 0)
+		(at 190.754 84.836 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -595,7 +595,7 @@
 	)
 	(text "+5VSB"
 		(exclude_from_sim no)
-		(at 190.5 74.93 0)
+		(at 189.738 74.676 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -686,9 +686,9 @@
 		)
 		(uuid "9c2835af-a8b7-4739-bbf6-7c5b82806c95")
 	)
-	(text "5VSB"
+	(text "+5VSB"
 		(exclude_from_sim no)
-		(at 163.83 69.85 0)
+		(at 152.654 75.438 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -760,7 +760,7 @@
 	)
 	(text "PWR_OK"
 		(exclude_from_sim no)
-		(at 191.77 64.77 0)
+		(at 190.246 64.77 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -768,6 +768,17 @@
 			(justify left)
 		)
 		(uuid "c01ceedd-520f-450a-a8d9-19cf653056e8")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 154.94 84.074 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left)
+		)
+		(uuid "cbeb808b-854f-47c2-bc96-7db7e63a555e")
 	)
 	(text "Verify with multimeter the correct position on the 14 pin connector!"
 		(exclude_from_sim no)
