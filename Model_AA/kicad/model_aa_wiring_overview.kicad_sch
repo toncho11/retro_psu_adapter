@@ -1,0 +1,862 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "144e0057-80b9-4b20-b2bc-bb89a201bf7a")
+	(paper "A3")
+	(lib_symbols)
+	(rectangle
+		(start 365.76 129.54)
+		(end 375.92 133.35)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "001ec979-d436-4103-bbf6-67dbd5b4b9ac")
+	)
+	(rectangle
+		(start 342.9 135.89)
+		(end 353.06 139.7)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "010808c3-7f5b-4002-9b62-3ce195690dea")
+	)
+	(polyline
+		(pts
+			(xy 279.4 74.93) (xy 289.56 74.93) (xy 289.56 134.62) (xy 314.96 134.62) (xy 314.96 144.78)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "01eae930-3095-44b1-b858-686a552724e6")
+	)
+	(polyline
+		(pts
+			(xy 132.08 88.9) (xy 132.08 144.78) (xy 332.74 144.78)
+		)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "02add15b-cf65-49ef-90fe-92e94a9d8cc1")
+	)
+	(polyline
+		(pts
+			(xy 279.4 83.82) (xy 284.48 83.82) (xy 284.48 163.83)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "19e59716-0633-426b-8741-bd5732d89245")
+	)
+	(circle
+		(center 279.4 74.93)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1aa12e0d-2f21-4b14-be6a-61a0c8f5b505")
+	)
+	(rectangle
+		(start 184.15 40.64)
+		(end 279.4 99.06)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1eeee0cc-0af8-466b-89af-061deaff69d7")
+	)
+	(circle
+		(center 284.48 163.83)
+		(radius 1.9298)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1f42b1f5-5e23-43e3-80ea-738133499b05")
+	)
+	(rectangle
+		(start 365.76 161.29)
+		(end 375.92 165.1)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2568eb87-0ccf-4cd1-b27b-c5a5606ed778")
+	)
+	(circle
+		(center 184.15 64.77)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "289a75bc-18fa-4244-973d-216ed7080478")
+	)
+	(circle
+		(center 314.96 144.78)
+		(radius 1.6)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "30e65ea7-e7ef-4b38-878b-c891b2c414e2")
+	)
+	(circle
+		(center 184.15 83.82)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "34a77cd3-4ada-404b-957e-aa8a69ce60ef")
+	)
+	(polyline
+		(pts
+			(xy 279.4 64.77) (xy 302.26 64.77) (xy 302.26 113.03) (xy 332.74 113.03)
+		)
+		(stroke
+			(width 0.75)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3575cde1-e012-4a9c-954d-92dd70f099fc")
+	)
+	(polyline
+		(pts
+			(xy 144.78 88.9) (xy 144.78 163.83) (xy 332.74 163.83)
+		)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "388901f3-e82f-411d-b9c4-7756aff8fc80")
+	)
+	(rectangle
+		(start 342.9 167.64)
+		(end 353.06 171.45)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "38cfce90-630d-4ec7-85c3-efb12f53b9db")
+	)
+	(circle
+		(center 279.4 83.82)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "41d8d2c4-17fa-45ac-a862-bbf9013e6ffd")
+	)
+	(rectangle
+		(start 104.14 39.37)
+		(end 162.56 88.9)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "434bb636-73b7-48ed-9315-0ff682032d25")
+	)
+	(rectangle
+		(start 342.9 129.54)
+		(end 353.06 133.35)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4a2563ed-5d69-49a8-b6b4-83966346ffd1")
+	)
+	(rectangle
+		(start 20.32 212.09)
+		(end 398.78 233.68)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "614409e5-808f-4c2d-9f6b-ec510c0b7dca")
+	)
+	(rectangle
+		(start 365.76 142.24)
+		(end 375.92 146.05)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8aa1e027-27eb-4a0b-8af8-c750d0bcccdc")
+	)
+	(rectangle
+		(start 342.9 154.94)
+		(end 353.06 158.75)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8cef9d0c-ef1c-4f3f-8079-eb93a1b0f8c6")
+	)
+	(rectangle
+		(start 332.74 107.95)
+		(end 387.35 177.8)
+		(stroke
+			(width 0.6)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "93be9b44-1e80-4769-8637-24fbd45bd7ab")
+	)
+	(rectangle
+		(start 15.24 39.37)
+		(end 72.39 90.17)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "96fd5c43-4cb4-40dd-88da-52ac1f46c6ae")
+	)
+	(circle
+		(center 184.15 74.93)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "97b58771-14ef-4ac9-8a3b-883392bab1b9")
+	)
+	(rectangle
+		(start 342.9 142.24)
+		(end 353.06 146.05)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9fef308f-61b5-42f0-910e-6728993beb9c")
+	)
+	(rectangle
+		(start 365.76 148.59)
+		(end 375.92 152.4)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c4223d3a-e019-4e4d-9489-4033d97683f2")
+	)
+	(rectangle
+		(start 365.76 154.94)
+		(end 375.92 158.75)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d7d065cd-902d-4a28-bf90-054e4a8a5c14")
+	)
+	(rectangle
+		(start 342.9 161.29)
+		(end 353.06 165.1)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d995d803-72bd-450b-b9a3-71ef1f3308b1")
+	)
+	(rectangle
+		(start 342.9 148.59)
+		(end 353.06 152.4)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dab2e7bc-5c05-4f4f-9ee1-115edc388edc")
+	)
+	(rectangle
+		(start 365.76 135.89)
+		(end 375.92 139.7)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e45c1051-7b08-46f5-8837-5211c7ce9d44")
+	)
+	(circle
+		(center 279.4 64.77)
+		(radius 1.2)
+		(stroke
+			(width 0.35)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "eb7b00dd-5758-4563-9c70-32dddf6ec1ea")
+	)
+	(rectangle
+		(start 365.76 167.64)
+		(end 375.92 171.45)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4e3a1b9-1d92-4753-9d95-e2ef8e91a4be")
+	)
+	(text "MAIN +5 V RAIL (high current), cabel with suitable high current rating (AWG 18 or less)"
+		(exclude_from_sim no)
+		(at 156.21 139.7 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0c0400f0-5ffe-4fe5-9b3c-6a539f9af178")
+	)
+	(text "All ATX rails"
+		(exclude_from_sim no)
+		(at 88.9 64.77 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+		)
+		(uuid "0f182b25-0a2a-4e79-998e-fe9466ee2fcb")
+	)
+	(text "retro_psu_adapter / Model_AA - FUNCTIONAL WIRING OVERVIEW"
+		(exclude_from_sim no)
+		(at 16.51 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0fb149a3-13d7-4a17-84cf-0ed4929e08ab")
+	)
+	(text "(near connector, onto MAIN GND)"
+		(exclude_from_sim no)
+		(at 297.18 157.226 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "28878df4-84ff-425b-99ca-d649676f61b9")
+	)
+	(text "(illustrative; no pin positions shown)"
+		(exclude_from_sim no)
+		(at 360.68 182.88 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+		)
+		(uuid "2d1d592b-1927-46ab-937e-6c8e5a46a431")
+	)
+	(text "(near connector, onto MAIN +5 V)"
+		(exclude_from_sim no)
+		(at 295.91 128.27 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left)
+		)
+		(uuid "364caf1f-783d-482c-8578-5573d3130f76")
+	)
+	(text "earthed (PE)"
+		(exclude_from_sim no)
+		(at 20.32 78.74 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "38a50821-c938-4713-9c90-d23eb46a0c01")
+	)
+	(text "DCOK"
+		(exclude_from_sim no)
+		(at 264.16 64.77 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "50df84d0-f8a5-453b-bedd-ebe0d3c31905")
+	)
+	(text "MAIN GND RETURN (high current), cabel with suitable high current rating"
+		(exclude_from_sim no)
+		(at 171.45 160.02 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5a7fa6fc-2283-41dd-a2da-d96aa879244b")
+	)
+	(text "DS1188"
+		(exclude_from_sim no)
+		(at 114.3 52.07 0)
+		(effects
+			(font
+				(size 2.6 2.6)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5e0ff04d-06cd-4f7a-8be0-2cfbc756447f")
+	)
+	(text "Model_AA control adapter"
+		(exclude_from_sim no)
+		(at 210.82 46.99 0)
+		(effects
+			(font
+				(size 2.6 2.6)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5ffabf85-11c9-4a46-84d6-98255e58d52e")
+	)
+	(text "PG"
+		(exclude_from_sim no)
+		(at 165.1 60.96 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left)
+		)
+		(uuid "60b62f13-53fb-470e-a0c5-96f814da1fe4")
+	)
+	(text "ATX SIDE"
+		(exclude_from_sim no)
+		(at 191.77 53.34 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "690c3cc5-66b9-485f-9324-e581ed092baa")
+	)
+	(text "Supplies main rails"
+		(exclude_from_sim no)
+		(at 109.22 71.12 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "6e4bc444-0aa0-4761-8883-4dc080fc3b62")
+	)
+	(text "Illustrative wiring topology only - NOT an electrical pinout or a validated harness drawing!"
+		(exclude_from_sim no)
+		(at 16.51 27.94 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "72bd9576-3130-4445-80de-0c0696ec5e5e")
+	)
+	(text "SPLICE GND TAP HERE"
+		(exclude_from_sim no)
+		(at 299.212 160.528 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "72f2a8ee-370f-462e-a5ff-74ea22705b02")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 191.77 85.09 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "7758b503-fb64-4058-b535-ecf980fdd887")
+	)
+	(text "+5VSB"
+		(exclude_from_sim no)
+		(at 190.5 74.93 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "78eb14a3-ac6f-4da2-81f0-62138aa18f85")
+	)
+	(text "VAX/MOTHERBOARD SIDE"
+		(exclude_from_sim no)
+		(at 242.316 53.848 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7a9a003f-95e2-483c-a073-396268f8ac22")
+	)
+	(text "PSU must be correctly"
+		(exclude_from_sim no)
+		(at 20.32 72.39 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "86cd1e40-92cb-4ce3-b466-168b751e9c94")
+	)
+	(text "DCOK -> VAX DCOK"
+		(exclude_from_sim no)
+		(at 290.068 61.468 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "88753e95-4cc7-4889-b580-1b93fd58537c")
+	)
+	(text "SPLICE +5 V TAP HERE"
+		(exclude_from_sim no)
+		(at 297.18 132.08 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8a91e707-b78f-408e-bda7-c7194b44153b")
+	)
+	(text "and ATX control lines"
+		(exclude_from_sim no)
+		(at 109.22 78.74 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "8df8a700-dd77-4139-8fcc-41576cb14884")
+	)
+	(text "Never connect the +5 V rail to GND. Verify with a meter before energizing!"
+		(exclude_from_sim no)
+		(at 25.4 228.6 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+			(justify left)
+		)
+		(uuid "954e05b9-e1ef-43e7-a1bb-bd054e8cd3a5")
+	)
+	(text "14-PIN CONNECTOR"
+		(exclude_from_sim no)
+		(at 360.68 121.92 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+		)
+		(uuid "9c2835af-a8b7-4739-bbf6-7c5b82806c95")
+	)
+	(text "5VSB"
+		(exclude_from_sim no)
+		(at 163.83 69.85 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "9e3590a4-b702-4476-8d51-5327b3b4564e")
+	)
+	(text "Other VAX power rails via DS1188 harness, not individually detailed here"
+		(exclude_from_sim no)
+		(at 166.624 172.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "a0cbba47-d890-4864-8469-a18a8721c1e0")
+	)
+	(text "GND TAP"
+		(exclude_from_sim no)
+		(at 264.16 85.09 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "a103f47c-4e51-49e0-ba9b-f80687b3733c")
+	)
+	(text "Crossing paths without a splice marker are NOT connected."
+		(exclude_from_sim no)
+		(at 25.908 218.44 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a89ca3ef-d43a-4990-972d-16517f916b23")
+	)
+	(text "VAX-compatible"
+		(exclude_from_sim no)
+		(at 20.32 50.8 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "abf9a722-4c03-4524-bb43-a43143583201")
+	)
+	(text "ATX power supply"
+		(exclude_from_sim no)
+		(at 20.32 58.42 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ad7184aa-6d72-4075-bb5e-6363c0cfe77d")
+	)
+	(text "PWR_OK"
+		(exclude_from_sim no)
+		(at 191.77 64.77 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "c01ceedd-520f-450a-a8d9-19cf653056e8")
+	)
+	(text "Verify with multimeter the correct position on the 14 pin connector!"
+		(exclude_from_sim no)
+		(at 25.4 223.52 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left)
+		)
+		(uuid "e5d21aa5-ec7c-4e72-8be0-ca3974fbd823")
+	)
+	(text "VAX motherboard"
+		(exclude_from_sim no)
+		(at 360.68 115.57 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				(thickness 0.3)
+				(bold yes)
+			)
+		)
+		(uuid "f768d3b4-b01e-48ca-a3bf-e5e3b05b32c5")
+	)
+	(text "5V TAP"
+		(exclude_from_sim no)
+		(at 264.16 74.93 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "ffe7a1e7-b0d7-4f19-8fb9-6e5e0901e3c3")
+	)
+	(polyline
+		(pts
+			(xy 234.95 55.88) (xy 234.95 92.71)
+		)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(uuid "231f3574-8ac5-414d-9697-e6c9b55959c8")
+	)
+	(polyline
+		(pts
+			(xy 162.56 74.93) (xy 184.15 74.93)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(uuid "4876ec29-6339-4435-bdbe-fc1eb3579dbf")
+	)
+	(polyline
+		(pts
+			(xy 72.39 60.96) (xy 104.14 60.96)
+		)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(uuid "5a7072c5-da93-4539-b8f1-1a7baf4b336f")
+	)
+	(polyline
+		(pts
+			(xy 162.56 83.82) (xy 184.15 83.82)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(uuid "b56b934f-8f7c-42a1-bcf0-69da0fbf607b")
+	)
+	(polyline
+		(pts
+			(xy 162.56 64.77) (xy 184.15 64.77)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(uuid "e24c73e2-f1a6-421e-ab5d-c881172debeb")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
