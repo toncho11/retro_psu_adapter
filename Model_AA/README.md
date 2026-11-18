@@ -58,7 +58,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 
 # Warnings and important notes 
 
-These are important warnings regarding hardware safety, personal safety, and software.
+These are important warnings regarding hardware safety, personal safety, and software. Please also note that no amount of warnings can replace the expertise of a qualified professional. Written instructions, in English or any other language, may be ambiguous or subject to misinterpretation.
 
 * WARNING: External ATX PSU may leave chassis (you computer's case) unearthed! You are probably using an external ATX PSU that it is not touching the computer's case. An internal PSU is grounded and it touches the case. This grounds the case as well. An external PSU changes that. The case might still be grounded through the motherboard's several ground lines, but a proper Protective Earth (PE) line is still needed between the case and the ATX PSU!
 * WARNING: The bottom part of both the DS1188 and the Model AA are not electrically isolated. If your place them directly on the metal surface in you computer's case then then the high current rails from the DS188 will short circuit. Always put isolation under both cards - DS1188 and an ATX adapter (or any PCB card). A 3D case maybe provided in the future for both cards.
