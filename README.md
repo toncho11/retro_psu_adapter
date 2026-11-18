@@ -39,6 +39,6 @@ Always observe the following safety precautions:
 
 **A particularly dangerous situation can occur when an exposed conductive surface becomes energized due to a fault.** You may initially feel nothing if there is no effective current path through your body. However, touching another conductive or grounded surface with your hand, leg, or another part of your body can complete that path, allowing potentially lethal current to flow. **The absence of an electric shock does not mean a surface is safe to touch!**
 
+No amount of warnings can replace the expertise of a qualified professional. Written instructions, in English or any other language, may be ambiguous or subject to misinterpretation!
 
-
-**If you are unsure about any aspect of electrical safety, do not proceed without assistance from a qualified professional.**
+**If you are unsure about any aspect of electrical safety, do not proceed without assistance from a qualified professional!**
