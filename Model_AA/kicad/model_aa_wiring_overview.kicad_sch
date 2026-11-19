@@ -44,7 +44,7 @@
 	)
 	(polyline
 		(pts
-			(xy 132.08 88.9) (xy 132.08 144.78) (xy 332.74 144.78)
+			(xy 132.08 90.17) (xy 132.08 144.78) (xy 332.74 144.78)
 		)
 		(stroke
 			(width 0.8)
@@ -54,19 +54,6 @@
 			(type none)
 		)
 		(uuid "02add15b-cf65-49ef-90fe-92e94a9d8cc1")
-	)
-	(polyline
-		(pts
-			(xy 279.4 83.82) (xy 284.48 83.82) (xy 284.48 163.83)
-		)
-		(stroke
-			(width 0.65)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "19e59716-0633-426b-8741-bd5732d89245")
 	)
 	(circle
 		(center 279.4 74.93)
@@ -91,18 +78,6 @@
 			(type none)
 		)
 		(uuid "1eeee0cc-0af8-466b-89af-061deaff69d7")
-	)
-	(circle
-		(center 284.48 163.83)
-		(radius 1.9298)
-		(stroke
-			(width 0.35)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1f42b1f5-5e23-43e3-80ea-738133499b05")
 	)
 	(rectangle
 		(start 365.76 161.29)
@@ -167,7 +142,7 @@
 	)
 	(polyline
 		(pts
-			(xy 144.78 88.9) (xy 144.78 163.83) (xy 332.74 163.83)
+			(xy 144.78 90.17) (xy 144.78 163.83) (xy 332.74 163.83)
 		)
 		(stroke
 			(width 0.8)
@@ -189,18 +164,6 @@
 			(type none)
 		)
 		(uuid "38cfce90-630d-4ec7-85c3-efb12f53b9db")
-	)
-	(circle
-		(center 279.4 83.82)
-		(radius 1.2)
-		(stroke
-			(width 0.35)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "41d8d2c4-17fa-45ac-a862-bbf9013e6ffd")
 	)
 	(rectangle
 		(start 102.87 40.64)
@@ -430,17 +393,6 @@
 		)
 		(uuid "0fb149a3-13d7-4a17-84cf-0ed4929e08ab")
 	)
-	(text "(near connector, onto MAIN GND)"
-		(exclude_from_sim no)
-		(at 297.18 157.226 0)
-		(effects
-			(font
-				(size 1.35 1.35)
-			)
-			(justify left)
-		)
-		(uuid "28878df4-84ff-425b-99ca-d649676f61b9")
-	)
 	(text "(illustrative; no pin positions shown)"
 		(exclude_from_sim no)
 		(at 360.68 182.88 0)
@@ -483,19 +435,6 @@
 			(justify left)
 		)
 		(uuid "50df84d0-f8a5-453b-bedd-ebe0d3c31905")
-	)
-	(text "MAIN GND RETURN (high current), cabel with suitable high current rating"
-		(exclude_from_sim no)
-		(at 171.45 160.02 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5a7fa6fc-2283-41dd-a2da-d96aa879244b")
 	)
 	(text "DS1188"
 		(exclude_from_sim no)
@@ -568,19 +507,6 @@
 			(justify left)
 		)
 		(uuid "72bd9576-3130-4445-80de-0c0696ec5e5e")
-	)
-	(text "SPLICE GND TAP HERE"
-		(exclude_from_sim no)
-		(at 299.212 160.528 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "72f2a8ee-370f-462e-a5ff-74ea22705b02")
 	)
 	(text "GND"
 		(exclude_from_sim no)
@@ -697,9 +623,9 @@
 		)
 		(uuid "9e3590a4-b702-4476-8d51-5327b3b4564e")
 	)
-	(text "Other VAX power rails via DS1188 harness, not individually detailed here"
+	(text "All other VAX power rails via DS1188 harness, not individually detailed here"
 		(exclude_from_sim no)
-		(at 166.624 172.72 0)
+		(at 156.718 160.528 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -826,7 +752,7 @@
 	)
 	(polyline
 		(pts
-			(xy 162.56 74.93) (xy 184.15 74.93)
+			(xy 161.29 74.93) (xy 184.15 74.93)
 		)
 		(stroke
 			(width 0.65)
@@ -836,7 +762,7 @@
 	)
 	(polyline
 		(pts
-			(xy 72.39 60.96) (xy 104.14 60.96)
+			(xy 72.39 60.96) (xy 102.87 60.96)
 		)
 		(stroke
 			(width 0.8)
@@ -846,7 +772,7 @@
 	)
 	(polyline
 		(pts
-			(xy 162.56 83.82) (xy 184.15 83.82)
+			(xy 161.29 83.82) (xy 184.15 83.82)
 		)
 		(stroke
 			(width 0.65)
@@ -856,7 +782,7 @@
 	)
 	(polyline
 		(pts
-			(xy 162.56 64.77) (xy 184.15 64.77)
+			(xy 161.29 64.77) (xy 184.15 64.77)
 		)
 		(stroke
 			(width 0.65)
