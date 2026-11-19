@@ -634,17 +634,6 @@
 		)
 		(uuid "a0cbba47-d890-4864-8469-a18a8721c1e0")
 	)
-	(text "GND TAP"
-		(exclude_from_sim no)
-		(at 264.16 85.09 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left)
-		)
-		(uuid "a103f47c-4e51-49e0-ba9b-f80687b3733c")
-	)
 	(text "Crossing paths without a splice marker are NOT connected."
 		(exclude_from_sim no)
 		(at 25.908 218.44 0)
