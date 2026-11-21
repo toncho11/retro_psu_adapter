@@ -47,7 +47,7 @@ const byte RED_LED = 3;
 
 // Default for 47k/10k divider + internal ~1.1 V reference.
 // Calibrate: SCALE = multimeter_voltage / ADC_count
-const float SCALE = 0.006001;
+const float SCALE = 0.0060525;
 
 const float VMIN_BAD  = 4.80;
 const float VMIN_GOOD = 4.85;
