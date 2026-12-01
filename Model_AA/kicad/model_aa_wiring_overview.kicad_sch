@@ -240,8 +240,8 @@
 		(uuid "5d5b2f76-eb37-4a95-8415-44ae92d9a45d")
 	)
 	(rectangle
-		(start 20.32 212.09)
-		(end 398.78 233.68)
+		(start 20.574 212.09)
+		(end 398.78 240.03)
 		(stroke
 			(width 0.4)
 			(type default)
@@ -445,7 +445,7 @@
 		)
 		(uuid "f4e3a1b9-1d92-4753-9d95-e2ef8e91a4be")
 	)
-	(text "MAIN +5 V RAIL (high current), cabel with suitable high current rating (AWG 18 or less)"
+	(text "one MAIN +5 V RAIL (high current), cabel with suitable high current rating (AWG 18 or less)"
 		(exclude_from_sim no)
 		(at 156.21 139.7 0)
 		(effects
@@ -483,23 +483,13 @@
 	)
 	(text "(illustrative; no pin positions shown)"
 		(exclude_from_sim no)
-		(at 360.68 182.88 0)
+		(at 359.41 175.006 0)
 		(effects
 			(font
 				(size 1.5 1.5)
 			)
 		)
 		(uuid "2d1d592b-1927-46ab-937e-6c8e5a46a431")
-	)
-	(text "Littelfuse 0251.062MXL - in series with 5V TAP only"
-		(exclude_from_sim no)
-		(at 319.532 127.254 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-			)
-		)
-		(uuid "2de22584-25a6-4e57-9d48-55f51131b219")
 	)
 	(text "(near 14-pin connector; fuse is upstream)"
 		(exclude_from_sim no)
@@ -523,9 +513,33 @@
 		)
 		(uuid "38a50821-c938-4713-9c90-d23eb46a0c01")
 	)
+	(text "PE (Protective Earth)"
+		(exclude_from_sim no)
+		(at 376.936 189.23 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "393056a0-e686-4360-808a-8e9ad01b8dd4")
+	)
+	(text "Do not forget PE (Protective Earth)!"
+		(exclude_from_sim no)
+		(at 25.908 217.932 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "44a12a59-a409-4217-a973-e6a2f0851010")
+	)
 	(text "Direct PSU-to-computer metal chassis bond; NOT a DC GND / Model_AA signal"
 		(exclude_from_sim no)
-		(at 190.5 206.375 0)
+		(at 185.166 203.708 0)
 		(effects
 			(font
 				(size 1.9 1.9)
@@ -560,7 +574,7 @@
 	)
 	(text "Model_AA control adapter"
 		(exclude_from_sim no)
-		(at 210.82 46.99 0)
+		(at 208.28 45.974 0)
 		(effects
 			(font
 				(size 2.6 2.6)
@@ -606,9 +620,9 @@
 		)
 		(uuid "6e4bc444-0aa0-4761-8883-4dc080fc3b62")
 	)
-	(text "VAXstation 3100 M38 - COMPUTER"
+	(text "VAXstation 3100 M38 - COMPUTER CASE"
 		(exclude_from_sim no)
-		(at 337.82 104.9 0)
+		(at 338.328 98.044 0)
 		(effects
 			(font
 				(size 2.1 2.1)
@@ -689,7 +703,7 @@
 	)
 	(text "SPLICE TO MAIN +5V HERE"
 		(exclude_from_sim no)
-		(at 281.94 151.13 0)
+		(at 286.004 151.13 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -713,7 +727,7 @@
 	)
 	(text "Never connect the +5 V rail to GND. Verify with a meter before energizing!"
 		(exclude_from_sim no)
-		(at 25.4 228.6 0)
+		(at 25.146 233.68 0)
 		(effects
 			(font
 				(size 1.9 1.9)
@@ -758,7 +772,7 @@
 	)
 	(text "Crossing paths without a splice marker are NOT connected."
 		(exclude_from_sim no)
-		(at 25.908 218.44 0)
+		(at 25.654 223.52 0)
 		(effects
 			(font
 				(size 1.9 1.9)
@@ -829,9 +843,9 @@
 		)
 		(uuid "cbeb808b-854f-47c2-bc96-7db7e63a555e")
 	)
-	(text "F1 - 62 mA VERY FAST FUSE"
+	(text "62 mA VERY FAST FUSE"
 		(exclude_from_sim no)
-		(at 310.896 122.682 0)
+		(at 308.102 129.54 0)
 		(effects
 			(font
 				(size 1.9 1.9)
@@ -843,7 +857,7 @@
 	)
 	(text "Verify with multimeter the correct position on the 14 pin connector!"
 		(exclude_from_sim no)
-		(at 25.4 223.52 0)
+		(at 25.146 228.6 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -877,7 +891,7 @@
 	)
 	(polyline
 		(pts
-			(xy 234.95 55.88) (xy 234.95 92.71)
+			(xy 232.156 57.912) (xy 232.156 97.536)
 		)
 		(stroke
 			(width 0.3)
