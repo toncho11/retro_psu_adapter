@@ -1330,7 +1330,7 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch")
 		(tags "Through hole pin header THT 1x02 2.54mm")
 		(property "Reference" "J2"
-			(at 0 -5.14 0)
+			(at 0 -3.04 0)
 			(layer "F.SilkS")
 			(uuid "6edacd89-c289-48f1-b3ef-5c14c13cbcb9")
 			(effects
@@ -2601,7 +2601,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch")
 		(tags "Through hole pin header THT 1x03 2.54mm")
 		(property "Reference" "J1"
-			(at 0 -2.6 270)
+			(at 0 -2.6 0)
 			(layer "F.SilkS")
 			(uuid "973167c4-b75f-4085-8dd4-8ecffdfd09c8")
 			(effects
