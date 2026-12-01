@@ -15,10 +15,10 @@ The adapter monitors the ATX PSU's Power Good (PG) signal and the +5 V rail near
 **1 output:**
 - **DCOK:** Signals the VAX to leave reset and begin booting.
 
-**Protection:**
-- During operation, the valid 5V TAP range is **4.80–5.25 V**.
+**Protection provided by the adapter:**
 - A falling PWR_OK signal immediately forces DCOK LOW via interrupt.
-- A 5V TAP outside the valid voltage range also forces DCOK LOW. **WARNING: It does not disconnect or shut down the main power rails!**
+- During operation, the valid 5V TAP range is **4.80–5.25 V**. If the voltage falls outside this range, DCOK goes LOW.
+- **WARNING:** Disabling DCOK does **not** disconnect or shut down the main power rails!
 - After a fault, the controller waits 1 second before repeating startup qualification.
 
 **Status LEDs:**
