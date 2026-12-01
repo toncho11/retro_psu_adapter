@@ -31,7 +31,7 @@
 	)
 	(polyline
 		(pts
-			(xy 279.4 74.93) (xy 289.56 74.93) (xy 289.56 134.62) (xy 314.96 134.62) (xy 314.96 144.78)
+			(xy 279.4 74.93) (xy 289.56 74.93) (xy 289.56 134.62) (xy 296.545 134.62)
 		)
 		(stroke
 			(width 0.65)
@@ -66,6 +66,19 @@
 			(type none)
 		)
 		(uuid "1aa12e0d-2f21-4b14-be6a-61a0c8f5b505")
+	)
+	(polyline
+		(pts
+			(xy 40.64 90.17) (xy 40.64 200.66) (xy 381 200.66) (xy 381 193.04)
+		)
+		(stroke
+			(width 1.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1aba169c-2eca-4e09-8b78-10596d5b16e8")
 	)
 	(rectangle
 		(start 184.15 40.64)
@@ -166,6 +179,30 @@
 		(uuid "38cfce90-630d-4ec7-85c3-efb12f53b9db")
 	)
 	(rectangle
+		(start 296.545 132.715)
+		(end 306.705 136.525)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "404d6ab6-5417-4ab1-91df-93fd846754c6")
+	)
+	(circle
+		(center 381 193.04)
+		(radius 1.4)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "40a786ef-6357-4ae2-97f8-06c5e316a398")
+	)
+	(rectangle
 		(start 102.87 40.64)
 		(end 161.29 90.17)
 		(stroke
@@ -188,6 +225,19 @@
 			(type none)
 		)
 		(uuid "4a2563ed-5d69-49a8-b6b4-83966346ffd1")
+	)
+	(polyline
+		(pts
+			(xy 332.74 177.8) (xy 332.74 193.04) (xy 405.13 193.04)
+		)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5d5b2f76-eb37-4a95-8415-44ae92d9a45d")
 	)
 	(rectangle
 		(start 20.32 212.09)
@@ -261,6 +311,19 @@
 		)
 		(uuid "97b58771-14ef-4ac9-8a3b-883392bab1b9")
 	)
+	(polyline
+		(pts
+			(xy 332.74 107.95) (xy 332.74 101.6) (xy 405.13 101.6)
+		)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9cdc6501-587e-4e12-9c20-b2b4de906aa6")
+	)
 	(rectangle
 		(start 342.9 142.24)
 		(end 353.06 146.05)
@@ -272,6 +335,31 @@
 			(type none)
 		)
 		(uuid "9fef308f-61b5-42f0-910e-6728993beb9c")
+	)
+	(circle
+		(center 40.64 90.17)
+		(radius 1.4)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a885197c-c0e7-4ae9-a72d-ae042cacd18d")
+	)
+	(polyline
+		(pts
+			(xy 306.705 134.62) (xy 314.96 134.62) (xy 314.96 144.78)
+		)
+		(stroke
+			(width 0.65)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ae116fd2-8cc4-4f3b-9c12-27804bb6bf0c")
 	)
 	(rectangle
 		(start 365.76 148.59)
@@ -403,9 +491,19 @@
 		)
 		(uuid "2d1d592b-1927-46ab-937e-6c8e5a46a431")
 	)
-	(text "(near connector, onto MAIN +5 V)"
+	(text "Littelfuse 0251.062MXL - in series with 5V TAP only"
 		(exclude_from_sim no)
-		(at 295.91 128.27 0)
+		(at 319.532 127.254 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "2de22584-25a6-4e57-9d48-55f51131b219")
+	)
+	(text "(near 14-pin connector; fuse is upstream)"
+		(exclude_from_sim no)
+		(at 281.94 156.21 0)
 		(effects
 			(font
 				(size 1.35 1.35)
@@ -424,6 +522,17 @@
 			(justify left)
 		)
 		(uuid "38a50821-c938-4713-9c90-d23eb46a0c01")
+	)
+	(text "Direct PSU-to-computer metal chassis bond; NOT a DC GND / Model_AA signal"
+		(exclude_from_sim no)
+		(at 190.5 206.375 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(thickness 0.23)
+			)
+		)
+		(uuid "4f81b5f6-e14f-4e72-ab51-366883535832")
 	)
 	(text "DCOK"
 		(exclude_from_sim no)
@@ -497,6 +606,19 @@
 		)
 		(uuid "6e4bc444-0aa0-4761-8883-4dc080fc3b62")
 	)
+	(text "VAXstation 3100 M38 - COMPUTER"
+		(exclude_from_sim no)
+		(at 337.82 104.9 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6fc17148-7e80-4467-aba2-4eda9cc5d8d9")
+	)
 	(text "Illustrative wiring topology only - NOT an electrical pinout or a validated harness drawing!"
 		(exclude_from_sim no)
 		(at 16.51 27.94 0)
@@ -565,9 +687,9 @@
 		)
 		(uuid "88753e95-4cc7-4889-b580-1b93fd58537c")
 	)
-	(text "SPLICE +5 V TAP HERE"
+	(text "SPLICE TO MAIN +5V HERE"
 		(exclude_from_sim no)
-		(at 297.18 132.08 0)
+		(at 281.94 151.13 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -684,6 +806,18 @@
 		)
 		(uuid "c01ceedd-520f-450a-a8d9-19cf653056e8")
 	)
+	(text "PE (PROTECTIVE EARTH) - REQUIRED FOR ELECTRICAL SAFETY"
+		(exclude_from_sim no)
+		(at 185.42 195.58 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.34)
+				(bold yes)
+			)
+		)
+		(uuid "c251cc7d-de1c-4e47-ba03-c0640cfd933c")
+	)
 	(text "GND"
 		(exclude_from_sim no)
 		(at 154.94 84.074 0)
@@ -694,6 +828,18 @@
 			(justify left)
 		)
 		(uuid "cbeb808b-854f-47c2-bc96-7db7e63a555e")
+	)
+	(text "F1 - 62 mA VERY FAST FUSE"
+		(exclude_from_sim no)
+		(at 310.896 122.682 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(thickness 0.27)
+				(bold yes)
+			)
+		)
+		(uuid "ded1e693-c2a6-486e-bbc6-99015a667620")
 	)
 	(text "Verify with multimeter the correct position on the 14 pin connector!"
 		(exclude_from_sim no)
