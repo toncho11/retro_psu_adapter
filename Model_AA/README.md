@@ -35,7 +35,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * find a compatible ATX power supply. A list is available [here](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/compatible_psu.md). Only the Antec model has been tested, and full compatibility cannot be guaranteed.
 * Print PCB.
 * Order [BOM](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/kicad/BOM.md)
-* Order [DS1188 ATX splitter](https://www.amazon.com/clp/B01NBU2C64). Other splitters might be cheaper, but this one is the only one that seems to have really tick tracks that can sustain hight current. Ordering to Europe is expensive.
+* Order [Electronics-Salon D-1188 24/20-Pin ATX DC Power Supply ATX splitter](https://www.amazon.com/clp/B01NBU2C64). Other splitters might be cheaper, but this one is the only one that seems to have really tick tracks that can sustain hight current. Ordering to Europe is expensive.
 * Solder the electronic components
 * Check [warnings section](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/README.md#warnings-and-important-notes) for personal and hardware safety and other important notes!!!
 * Compile and install firmware on the Arduino Nano
