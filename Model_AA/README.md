@@ -33,6 +33,7 @@ The current adapter cannot distinguish an intentional PSU shutdown from a power 
 * check [Disclaimer](https://github.com/toncho11/retro_psu_adapter/blob/main/DISCLAIMER.txt) first
 * check the [VAX 3100 M38 PSU doc](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/vax_3100_M38_doc.md) to understand what voltages and max current you need
 * find a compatible ATX power supply. A list is available [here](https://github.com/toncho11/retro_psu_adapter/blob/main/docs/vax_3100_m38/compatible_psu.md). Only the Antec model has been tested, and full compatibility cannot be guaranteed.
+* Attach a dedicated PE (Procted Earth) cable between the PSU's approved grounding point and the VAX metal chassis. Verify that the PE connection is secure and electrically continuous. Check [document](https://www.hqdoc.com/storage/file/20261026/404d1fa5716ef5234597e7b342ca8736.pdf?#page=160).
 * Print PCB.
 * Order [BOM](https://github.com/toncho11/retro_psu_adapter/blob/main/Model_AA/kicad/BOM.md)
 * Order [Electronics-Salon D-1188 24/20-Pin ATX DC Power Supply ATX splitter](https://www.amazon.com/clp/B01NBU2C64). Other splitters might be cheaper, but this one is the only one that seems to have really tick tracks that can sustain hight current. Ordering to Europe is expensive.
