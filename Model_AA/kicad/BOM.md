@@ -2,7 +2,7 @@
 
 | Name | Value | Comment |
 |---|---|---|
-| U1 | Arduino Nano v3.x | ATmega328P controller |
+| U1 | Arduino Nano v3.x | Arduino Nano V3.0 compatible board (ATmega328P, 5 V, 16 MHz). Standard 30-pin Nano form factor. Clones with CH340/CH341 USB interface are supported. You might need to select "Arduino Nano → ATmega328P (Old Bootloader)" when uploading firmware.  |
 | Q1 | 2N3904 | NPN transistor, DCOK control |
 | Q2 | 2N7000 | N-channel MOSFET, green LED control |
 | R3, R15 | 1 kΩ | Resistors (2 pcs) |
